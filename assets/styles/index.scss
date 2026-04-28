@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+
+:root,
+html {
+  height: 100%;
+  width: 100%;
+  color: #333333;
+  scroll-behavior: smooth;
+  font-family: "Lato", sans-serif;
+  // font-size: 16px;
+}
+
+*:before,
+*:after {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  color: #000000;
+  font-weight: 300;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+a {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.form-input {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+.form-input,
+.form-input-section label {
+  color: #181a20;
+  font-family: "Poppins";
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 26px;
+  text-align: left;
+}
+
+.form-input input {
+  display: flex;
+  padding: 18px 12px 18px 24px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  border-radius: 8px;
+  border: 1px solid #dddddd;
+  background: #fbfbfb;
+  transition: border-color 0.3s;
+  outline: none;
+  color: #181a20;
+}
+
+.form-input input[type="email"].error {
+  border-color: red !important;
+}
+
+.form-input .input-helper {
+  color: red !important;
+  font-size: 12px !important;
+  opacity: 0.7;
+  margin-bottom: -12px !important;
+}
+
+.form-input textarea {
+  display: flex;
+  padding: 10px 8px 18px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  border-radius: 8px;
+  border: 0.6px solid #e8e6e6;
+  background: #fbfbfb;
+  transition: border-color 0.3s;
+  outline: none;
+  color: #323f4b;
+}
+
+.password-input {
+  position: relative;
+}
+
+i.password-visibility {
+  height: 26px;
+  cursor: pointer;
+  fill: #0a2e65;
+  top: 20px;
+  width: 26px;
+  opacity: 1;
+  position: absolute;
+  right: 12px;
+}
+
+.submit-button {
+  display: flex;
+  gap: 8px;
+  padding: 16px 0px 17px 0px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2px;
+  background: #91661a;
+  border: none;
+  color: #fff;
+  text-align: center;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.5px;
+  cursor: pointer;
+}
+
+.submit-button[disabled] {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.form-input input:focus {
+  border: 1px solid #000000;
+}
+
+.pagination-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 12px;
+}
+
+.paginate-buttons {
+  height: 40px;
+  width: 40px;
+  border-radius: 20px;
+  cursor: pointer;
+  background-color: rgb(242, 242, 242);
+  border: 1px solid rgb(217, 217, 217);
+  color: #91661a;
+}
+
+.paginate-buttons:hover {
+  background-color: #ffff;
+  transition: 0.4s ease-in;
+}
+
+.active-page {
+  background-color: #91661a;
+  border: 1px solid #91661a;
+  color: white;
+}
+
+.active-page:hover {
+  background-color: #91661a;
+}
+
+@font-face {
+  font-family: "Geist Sans";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(https://cdn.jsdelivr.net/fontsource/fonts/geist-sans@latest/latin-400-normal.woff2)
+      format("woff2"),
+    url(https://cdn.jsdelivr.net/fontsource/fonts/geist-sans@latest/latin-400-normal.woff)
+      format("woff");
+}
+
+button {
+  border-radius: 12px;
+  padding: 12px 21px;
+  font-weight: 400;
+  cursor: pointer;
+  font-family: "Lexend", serif;
+  transition: 0.4s ease-in-out;
+}
+
+.login-button {
+  background: #0a0f290a;
+}
+
+.register-button {
+  background: #1056ae;
+  color: #ffffff;
+}
+
+.login-button:hover {
+  transition: 0.4s ease-in-out;
+  background: #1056ae;
+  color: #ffffff;
+}
+
+.login-button:hover + .register-button {
+  transition: 0.4s ease-in-out;
+  background: #0a0f290a;
+  color: #000000;
+}
+
+.register-button:hover {
+  transition: 0.4s ease-in-out;
+  background: #2d84ef;
+  color: #ffffff;
+}

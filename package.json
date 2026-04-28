@@ -1,0 +1,35 @@
+{
+  "name": "transplify-application",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.89.0",
+    "@fortawesome/fontawesome-free": "^6.7.2",
+    "@nuxt/content": "^3.5.1",
+    "@nuxtjs/supabase": "^2.0.4",
+    "@types/mixpanel-browser": "^2.60.0",
+    "@types/three": "^0.184.0",
+    "html2canvas": "^1.4.1",
+    "mixpanel-browser": "^2.78.0",
+    "nodemailer": "^8.0.2",
+    "nuxt": "^3.17.4",
+    "resend": "^6.12.2",
+    "three": "^0.184.0",
+    "vue": "^3.5.14"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "sass-embedded": "^1.89.0"
+  }
+}
